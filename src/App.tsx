@@ -44,6 +44,7 @@ import Partnerships from "./pages/Partnerships";
 import Careers from "./pages/Careers";
 import Promotions from "./pages/Promotions";
 import ServiceAreasPage from "./pages/ServiceAreas";
+import FloatingPhone from "./components/excellus/FloatingPhone";
 
 const queryClient = new QueryClient();
 
