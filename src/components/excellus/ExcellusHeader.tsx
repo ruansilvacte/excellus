@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Menu, X, ArrowRight } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/excellus-logo.png";
+import logo from "@/assets/excellus-logo.png.asset.json";
 
 const navItems = [
   { label: "Home", href: "/" },
@@ -20,7 +20,7 @@ export default function ExcellusHeader() {
     <header className="fixed top-0 inset-x-0 z-50 transition-all duration-500 bg-white border-b border-border/60">
       <div className="container mx-auto flex items-center justify-between h-20 md:h-28 px-4 md:px-6">
         <Link to="/" aria-label="Excellus Remodeling" className="flex items-center">
-          <img src={logo} alt="Excellus Remodeling" className="h-14 md:h-28 w-auto object-center" />
+          <img src={logo.url} alt="Excellus Remodeling" className="h-14 md:h-28 w-auto object-center" />
         </Link>
 
         <nav aria-label="Main" className="hidden md:flex items-center gap-10">
