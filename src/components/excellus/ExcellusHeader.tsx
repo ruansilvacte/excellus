@@ -18,9 +18,9 @@ export default function ExcellusHeader() {
 
   return (
     <header className="fixed top-0 inset-x-0 z-50 transition-all duration-500 bg-white border-b border-border/60">
-      <div className="container mx-auto flex items-center justify-between h-16 md:h-24 px-4 md:px-6">
+      <div className="container mx-auto flex items-center justify-between h-20 md:h-28 px-4 md:px-6">
         <Link to="/" aria-label="Excellus Remodeling" className="flex items-center">
-          <img src={logo} alt="Excellus Remodeling" className="h-10 md:h-20 w-auto object-center" />
+          <img src={logo} alt="Excellus Remodeling" className="h-14 md:h-28 w-auto object-center" />
         </Link>
 
         <nav aria-label="Main" className="hidden md:flex items-center gap-10">

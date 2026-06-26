@@ -2,19 +2,19 @@ import { Quote } from "lucide-react";
 
 const testimonials = [
   {
-    text: "Excellus completely transformed our master bathroom. The finish is impeccable, and the team treated our home with the utmost care. We recommend them without reservation.",
-    name: "Sarah L.",
-    location: "Winter Garden, FL",
+    text: "I've had some not-so-great experiences with remodeling in the past, so after carefully evaluating my options, I chose Excellus and I will definitely continue working with them in the future. They truly care about quality and transparency.",
+    name: "Celmi Silva",
+    location: "Homeowner",
   },
   {
-    text: "Professionalism from start to finish. The custom LED slatted panel turned out exactly as we envisioned and has greatly enhanced the value of our vacation home.",
-    name: "Marcus T.",
-    location: "Lake Nona, FL",
+    text: "The best work ever!",
+    name: "Go Visa",
+    location: "Go Visa's CEO",
   },
   {
-    text: "Sophistication, on-time delivery, and a seamless process. The warranty they offered gave us complete peace of mind. We look forward to working with them again.",
-    name: "Emma R.",
-    location: "Orlando, FL",
+    text: "High quality service and professionalism. You can hire with confidence. I hired it and it was the best thing I did.",
+    name: "Vanessa Castro",
+    location: "Architect",
   },
 ];
 

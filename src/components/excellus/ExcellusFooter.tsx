@@ -12,8 +12,8 @@ const navLinks = [
 
 const areas = [
   "Orlando", "Winter Garden", "Winter Park", "Horizon West",
-  "Lake Nona", "Lake Mary", "Z World", "Apopka",
-  "Windermere", "Gotha", "Ocala", "Deltona", "Daytona"
+  "Lake Nona", "Lake Mary", "Apopka",
+  "Gotha", "Ocala", "Deltona", "Daytona"
 ];
 
 export default function ExcellusFooter() {
@@ -86,9 +86,6 @@ export default function ExcellusFooter() {
             <a href="#" className="hover:text-primary transition-colors">Terms of Use</a>
           </div>
         </div>
-        <p className="mt-3 text-center md:text-left text-[0.65rem] md:text-[0.7rem] text-muted-foreground/70 font-light">
-          Legal Name: [To be defined]
-        </p>
       </div>
     </footer>
   );
