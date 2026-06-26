@@ -1,5 +1,5 @@
 import { Instagram, Mail, MapPin, Phone } from "lucide-react";
-import logo from "@/assets/excellus-logo.png.asset.json";
+import logo from "@/assets/excellus-logo.png";
 
 const navLinks = [
   { label: "Home", href: "#home" },
@@ -24,8 +24,8 @@ export default function ExcellusFooter() {
       <div className="container mx-auto px-4 md:px-6 py-8 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-12">
           <div>
-            <div className="flex items-center mb-4 md:mb-5">
-              <img src={logo.url} alt="Excellus" className="h-12 md:h-20 w-auto object-contain" />
+            <div className="flex items-center h-10 md:h-16 mb-4 md:mb-5">
+              <img src={logo} alt="Excellus" className="h-full w-auto max-w-[140px] md:max-w-[180px] object-contain" />
             </div>
             <p className="text-xs md:text-sm text-muted-foreground leading-relaxed font-light max-w-xs">
               Luxury home remodeling in Orlando and surrounding areas, delivering excellence, sophistication, and a commitment to every detail.
