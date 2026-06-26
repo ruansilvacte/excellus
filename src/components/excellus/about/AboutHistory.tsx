@@ -87,7 +87,7 @@ export default function AboutHistory() {
               <h4 className="text-[0.6rem] tracking-[0.3em] uppercase text-primary font-medium mb-3">Service Areas</h4>
               <p className="text-xs md:text-sm text-foreground/75 leading-relaxed font-light">
                 We serve <strong>Orlando and surrounding areas:</strong> Winter Garden, Winter Park, Horizon West, Lake Nona,
-                Lake Mary, Z World, Gotha, Ocala, Deltona, and Daytona.
+                Lake Mary, Apopka, Gotha, Ocala, Deltona, and Daytona.
               </p>
             </div>
           </div>
