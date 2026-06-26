@@ -3,8 +3,8 @@ import { Mail } from "lucide-react";
 
 const areas = [
   "Orlando", "Winter Garden", "Winter Park", "Horizon West",
-  "Lake Nona", "Lake Mary", "Z World", "A Popca",
-  "Winter Winter Mirror", "Gotha", "Ocala", "Deltona", "Daytona"
+  "Lake Nona", "Lake Mary", "Apopka",
+  "Gotha", "Ocala", "Deltona", "Daytona"
 ];
 
 function InstagramIcon({ className }: { className?: string }) {
