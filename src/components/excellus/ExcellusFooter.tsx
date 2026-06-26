@@ -12,8 +12,8 @@ const navLinks = [
 
 const areas = [
   "Orlando", "Winter Garden", "Winter Park", "Horizon West",
-  "Lake Nona", "Lake Mary", "Z World", "Apopka",
-  "Windermere", "Gotha", "Ocala", "Deltona", "Daytona"
+  "Lake Nona", "Lake Mary", "Apopka",
+  "Gotha", "Ocala", "Deltona", "Daytona"
 ];
 
 export default function ExcellusFooter() {
